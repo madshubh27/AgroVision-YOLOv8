@@ -1,0 +1,7 @@
+names:
+- Early_Blight_Sim
+- Mosaic_Sim
+nc: 2
+path: /Users/subhanshusingh/reserch project/debug/sanity_experiment
+train: train/images
+val: val/images

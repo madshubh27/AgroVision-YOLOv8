@@ -1,0 +1,40 @@
+# ============================================================
+# configs/dataset.yaml
+# YOLOv8 Dataset Configuration — Plant Disease Detection
+# ============================================================
+
+# ── Dataset Root Path ────────────────────────────────────────
+# OPTION A: Dataset inside the project (default after split_dataset.py)
+path: ./datasets
+
+# OPTION B: Dataset outside the project (uncomment and edit)
+# path: /absolute/path/to/your/datasets
+
+train: train/images
+val:   val/images
+test:  test/images
+
+# ── Classes ──────────────────────────────────────────────────
+# IMPORTANT: names must be a LIST (- item), NOT a dict (0: item)
+# Class 0 = first item, Class 1 = second item, etc.
+nc: 10
+names:
+  - Healthy
+  - Bacterial_Spot
+  - Early_Blight
+  - Late_Blight
+  - Leaf_Mold
+  - Septoria_Leaf_Spot
+  - Spider_Mites
+  - Target_Spot
+  - TYLCV
+  - Mosaic_Virus
+
+# ── YOLO Annotation Format Reference ────────────────────────
+# Each label .txt file: one line per bounding box
+#   <class_id> <x_center> <y_center> <width> <height>
+# All values normalised to [0.0, 1.0] relative to image size.
+# class_id is 0-indexed (0 = Healthy, 9 = Mosaic_Virus).
+#
+# Example valid label line:
+#   2 0.512 0.488 0.234 0.198   ← Early_Blight at centre of image

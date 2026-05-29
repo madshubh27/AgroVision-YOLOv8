@@ -1,0 +1,7 @@
+{
+  "sanity_check": "PASSED",
+  "map50": 0.995,
+  "map50_95": 0.9288,
+  "epochs": 5,
+  "yaml": "/Users/subhanshusingh/reserch project/debug/sanity_experiment/sanity_dataset.yaml"
+}

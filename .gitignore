@@ -1,0 +1,82 @@
+# ════════════════════════════════════════════════════════════
+# .gitignore — Plant Disease YOLOv8
+# ════════════════════════════════════════════════════════════
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# ── Virtual environments ──────────────────────────────────────
+venv/
+env/
+.venv/
+.env
+
+# ── Datasets (too large for git — use Git LFS or links) ──────
+datasets/raw/
+datasets/train/
+datasets/val/
+datasets/test/
+
+# ── Model weights (use git-lfs or releases) ───────────────────
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.mlmodel
+
+# ── Experiment outputs (auto-generated) ──────────────────────
+experiments/*/train/
+experiments/*/weights/
+experiments/*/predict/
+runs/
+
+# ── MVP generated data (rebuild with setup_dataset.py) ───────
+mvp/runs/
+mvp/outputs/
+mvp/dataset/train/
+mvp/dataset/val/
+mvp/dataset/test/
+
+# ── Debug sanity experiment images & weights ─────────────────
+debug/sanity_experiment/train/
+debug/sanity_experiment/val/
+debug/sanity_experiment/sanity_train/
+debug/label_visualization_*.jpg
+
+# ── Upload/output temp files ──────────────────────────────────
+app/uploads/*
+app/outputs/*
+!app/uploads/.gitkeep
+!app/outputs/.gitkeep
+
+# ── Logs ──────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── OS / IDE ──────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Jupyter Notebooks checkpoints ────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Distribution zip ─────────────────────────────────────────
+*.zip
+
+# ── Secrets ──────────────────────────────────────────────────
+.env
+secrets.yaml

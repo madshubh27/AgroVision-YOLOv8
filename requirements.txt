@@ -1,0 +1,59 @@
+# ============================================================
+# requirements.txt
+# Plant Disease Detection with YOLOv8
+# ============================================================
+
+# ── Core Deep Learning & YOLO ───────────────────────────────
+ultralytics>=8.2.0          # YOLOv8 by Ultralytics
+torch>=2.0.0                # PyTorch (CPU/GPU)
+torchvision>=0.15.0         # Torch vision utilities
+
+# ── Computer Vision ─────────────────────────────────────────
+opencv-python>=4.8.0        # OpenCV for image processing
+Pillow>=10.0.0              # Image I/O and manipulation
+
+# ── Image Augmentation ──────────────────────────────────────
+albumentations>=1.3.1       # Advanced image augmentation library
+imgaug>=0.4.0               # Alternative augmentation toolkit
+
+# ── Data Science & Utilities ────────────────────────────────
+numpy>=1.24.0               # Array operations
+pandas>=2.0.0               # Tabular data & CSV handling
+matplotlib>=3.7.0           # Plotting and visualization
+seaborn>=0.12.0             # Statistical plots
+scikit-learn>=1.3.0         # Metrics & preprocessing utilities
+scipy>=1.11.0               # Scientific computing
+
+# ── Experiment Tracking (optional but recommended) ──────────
+# Uncomment any one you prefer:
+# wandb>=0.15.0             # Weights & Biases
+# mlflow>=2.6.0             # MLflow
+# tensorboard>=2.13.0       # TensorBoard
+
+# ── Jupyter Notebooks (for EDA) ─────────────────────────────
+jupyter>=1.0.0
+ipywidgets>=8.0.0
+ipykernel>=6.0.0
+
+# ── YAML Parsing ────────────────────────────────────────────
+PyYAML>=6.0.1               # Dataset config parsing
+
+# ── Progress Bars & Logging ─────────────────────────────────
+tqdm>=4.65.0                # Progress bars
+loguru>=0.7.0               # Structured logging
+
+# ── Web Application (Streamlit UI) ──────────────────────────
+streamlit>=1.28.0              # Web app framework
+watchdog>=3.0.0                # Streamlit file watcher
+
+# ── API Server (optional FastAPI wrapper) ───────────────────
+# fastapi>=0.104.0
+# uvicorn>=0.24.0
+# python-multipart>=0.0.6    # File upload support
+
+# ── Google Colab Tunnel (optional) ──────────────────────────
+# pyngrok>=7.0.0              # Public URL tunneling for Colab
+
+# ── Optional: ONNX / TFLite Export ─────────────────────────
+# onnx>=1.14.0
+# onnxruntime>=1.16.0         # CPU inference without PyTorch

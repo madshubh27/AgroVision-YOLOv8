@@ -1,0 +1,10 @@
+# MVP Dataset — 2 classes only
+path: /Users/subhanshusingh/reserch project/mvp/dataset
+train: train/images
+val:   val/images
+test:  test/images
+
+nc: 2
+names:
+  - Healthy
+  - Early_Blight
